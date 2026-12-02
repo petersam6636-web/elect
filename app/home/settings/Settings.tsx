@@ -690,7 +690,7 @@ console.log(2)
                     <div className="relative aspect-square h-20 w-20 shrink-0 overflow-hidden rounded-[20px] border border-blue-400/20 bg-[#151d2a] shadow-[0_0_25px_rgba(59,130,246,0.12),0_12px_35px_rgba(0,0,0,0.45)]">
 
                       <Image
-                        src="/business-logo.png"
+                        src="/business-logo.jpg"
                         alt="Business logo"
                         fill
                         priority

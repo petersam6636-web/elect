@@ -743,7 +743,7 @@ console.log(2)
                       </p>
 
                       <p className="mt-1 text-sm font-semibold text-gray-100">
-                        VisionCraft
+                        DevCraft
                       </p>
 
                     </div>
@@ -759,7 +759,7 @@ console.log(2)
                   <div>
 
                     <p className="text-xs font-semibold tracking-wide text-gray-300">
-                      VisionCraft <span className="text-blue-400">·</span>
+                      DevCraft <span className="text-blue-400">·</span>
                     </p>
 
                     <p className="mt-0.5 text-[10px] text-gray-600">
